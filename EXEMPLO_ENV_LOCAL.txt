@@ -1,0 +1,28 @@
+PRÓXIMO PASSO - FAÇA ISTO:
+
+1. Abra a pasta "casamento-app"
+2. Crie um arquivo chamado ".env.local" (preste atenção no ponto no início!)
+3. Cole o conteúdo abaixo, SUBSTITUINDO pelos seus dados:
+
+===========================================
+NEXT_PUBLIC_SUPABASE_URL=https://seu-projeto.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...SUA_CHAVE_COMPLETA_AQUI
+===========================================
+
+COMO PEGAR ESSAS INFORMAÇÕES:
+
+1. Acesse sua dashboard do Supabase
+2. Clique em "Settings" (roda de engrenagem, lado esquerdo)
+3. Clique em "API"
+4. Copie o "Project URL" → Cole no NEXT_PUBLIC_SUPABASE_URL
+5. Copie o "anon public" → Cole no NEXT_PUBLIC_SUPABASE_ANON_KEY
+
+EXEMPLO (NÃO USE! Só para você ver o formato):
+
+NEXT_PUBLIC_SUPABASE_URL=https://xyzabc123.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inh5emFiYzEyMyIsInJvbGUiOiJhbm9uIiwiaWF0IjoxNjk0NTU5OTk5LCJleHAiOjE5OTk5OTk5OTl9.5KrW8Q1zH2c9pL4m0r5N3tY8wX7bZ4vA1eFgHjKpQrS
+
+⚠️ IMPORTANTE:
+- Não compartilhe sua ANON_KEY com ninguém
+- Nunca faça push do .env.local para GitHub
+- Se for fazer deploy no Vercel, adicione essas variáveis lá também (não via arquivo)
